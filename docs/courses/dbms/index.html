@@ -16,13 +16,13 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <nav class="navbar" id="topnav">
     <div class="container navbar-inner">
-      <a class="brand" href="../../index.html"><span class="mark">AL</span>DBMS · Course Hub</a>
+      <a class="brand" href="../../index.html"><span class="mark">.L</span>DBMS · Course Hub</a>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
         <span class="bar"></span><span class="bar"></span><span class="bar"></span>
       </button>
       <div class="nav-links" id="navLinks">
-        <a href="../../index.html">Courseware</a>
-        <a href="#syllabus">Schedule</a>
+        <a href="../../index.html">Home</a>
+        <a href="#syllabus">Syllabus</a>
         <a href="#lectures">Lectures</a>
         <a href="syllabus.md" class="cta">Syllabus ↓</a>
       </div>
@@ -32,9 +32,9 @@
   <header class="hero hero-compact">
     <div class="hero-frame" aria-hidden="true"></div>
     <div class="hero-content">
-      <p class="hero-eyebrow">DBMS &middot; Course hub</p>
+      <p class="hero-eyebrow">DBMS &middot; Course hub &middot; GCET Kashmir</p>
       <h1>DBMS</h1>
-      <p class="hero-tagline">Lecture schedule, slides, notes, assignments, labs and practice sets for DBMS — published from the courseware folder.</p>
+      <p class="hero-tagline">Lecture schedule, slides, notes, assignments and practice sets for DBMS — published from the courseware folder.</p>
       <div class="hero-chips">
         <span class="chip-glass">28 lectures</span>
         <span class="chip-glass">5 units</span>
@@ -42,7 +42,7 @@
         <span class="chip-glass">Student-safe PDFs</span>
       </div>
       <div class="hero-cta">
-        <a href="#lectures" class="btn btn-glass">Browse the lectures</a>
+        <a href="#lectures" class="btn btn-glass">Browse the weekly lectures</a>
         <a href="syllabus.md" class="btn btn-glass">Syllabus &darr;</a>
       </div>
     </div>
@@ -65,50 +65,27 @@
     <section id="syllabus" class="section">
       <div class="section-head">
         <p class="section-eyebrow">&sect; 01 &middot; Syllabus</p>
-        <h2 class="section-title">Weekly schedule</h2>
+        <h2 class="section-title">Course syllabus</h2>
       </div>
-      <div class="table-card">
+      <div class="prose"><p>Lecture schedule, slides, notes, assignments and practice sets for DBMS — published from the courseware folder.</p></div>
+      <div class="table-card" style="margin-top:1.4rem">
         <table>
+          <thead><tr><th>Unit</th><th>Lectures</th><th>Published</th></tr></thead>
           <tbody>
-            <tr><td><strong>Unit (weeks)</strong></td><td>CLOs<br><span class="text-muted">Primary assessment</span></td></tr>
-            <tr><td><strong>Weekly sprints / quizzes (best 10 of 12)</strong></td><td>10%<br><span class="text-muted">Current week + spaced retrieval of earlier weeks · Weekly, 15 min · CLO1–C10</span></td></tr>
-            <tr><td><strong>1</strong></td><td>**L01** ● Detailed syllabus of DATABASE (DBMS) · ● Database Management System for GATE · ● Introductory · ● DBMS Syllabus · ● Intro to DBMS · **L02** ● File System vs DBMS · ● DBMS architectures · ● OLAP vs OLTP · ● Schema and three-schema architecture · ● What is Data Independence?<br><span class="text-muted">Orientation; architecture vocabulary (CLO1) · S/N L01–L02; Q0 diagnostic (ungraded) · Student states 3-schema levels and gives one independence example per level; diagnostic baseline recorded</span></td></tr>
-            <tr><td><strong>2</strong></td><td>**L03** ● Concept of Keys · ● Candidate Keys and Super Keys · ● Primary Key and Alternate Keys · ● Model Questions on Number of Super Keys · **L04** ● Foreign Keys · ● Referential (Key) Integrity Constraints<br><span class="text-muted">Keys &amp; constraints — super-key counting is a high-yield exam item (CLO2) · S/N L03–L04; A1 issued · Student computes 2^(*n*−\ · *K*\ · ) super keys for a named candidate key *K* (assumption stated) and validates FK instances row-by-row</span></td></tr>
-            <tr><td><strong>3</strong></td><td>**L05** ● Functional Dependency · ● Attribute Closure · **L06** ● How to find number of Candidate Keys · ● Model Questions on Number of Candidate Keys<br><span class="text-muted">FDs &amp; candidate keys — counting all candidate keys under time (CLO3) · S/N L05–L06; **A1 due**; sprint: timed key-counting set · Student lists *all* candidate keys of an 8-attribute relation under given FDs, exactly</span></td></tr>
-            <tr><td><strong>4</strong></td><td>**L07** ● Intro to ER Model · ● Types of Attributes · ● Relationships in ER diagram · **L08** ● Cardinality Ratio and Participating Constraints · ● One-to-Many Mapping · ● One-to-One Mapping · ● Many-to-Many Mapping<br><span class="text-muted">ER modelling; instance-count prediction for 1:1, 1:M, M:N (CLO4) · S/N L07–L08; project spec issued · Student reads cardinality/participation off a diagram and predicts instance counts for 1:1, 1:M, M:N cases</span></td></tr>
-            <tr><td><strong>5</strong></td><td>**L09** ● Model questions on min. number of tables – I · ● Self-Referential · **L10** ● Weak Entity · ● Model questions on min. number of tables – II<br><span class="text-muted">ER→relational mapping; minimum-tables traps (CLO4) · S/N L09–L10; **A2 due**; project Milestone 1 due · Student derives min-table count for self-referential and weak-entity cases with the mapping rule cited per table</span></td></tr>
-            <tr><td><strong>6</strong></td><td>**L11** ● Normalization (heading) · ● Armstrong Axioms · ● Equivalence of FDs · ● Canonical Cover · **L12** ● Lossless Join Decomposition · ● Dependency Preserving Decomposition<br><span class="text-muted">FD theory; decomposition tests (CLO5) · S/N L11–L12; sprint: Armstrong-proof set · Student proves a derivable FD from Armstrong&#39;s axioms and tests a decomposition for losslessness (attribute-union + FD-closure method)</span></td></tr>
-            <tr><td><strong>7</strong></td><td>**L13** ● Normalization · ● First Normal Form · ● Second Normal Form · ● Third Normal Form · **L14** ● Boyce–Codd Normal Form · ● How to find Normal Form · ● Model Question on Highest Normal Form · ● Decomposition into Highest Normal Form<br><span class="text-muted">Normal forms — highest-NF identification and decomposition (CLO6) · S/N L13–L14; **A3 due** · Student states highest NF with the violating FD exhibited, and decomposes to BCNF/3NF with trade-off named</span></td></tr>
-            <tr><td><strong>8</strong></td><td>**L15** ● Intro to Relational Algebra · ● Selection and Projection · ● Cartesian Product · ● Union · ● Set-Difference · ● Rename · ● Intersection · **L16** (contd.) set-operation compatibility, expression simplification. *Minor 1 (Wks 1–7) this week*<br><span class="text-muted">RA foundations; hand evaluation (CLO7) · S/N L15–L16; Minor 1 · Student evaluates a 4-operator RA expression on a 3-row instance, set-compatibility checked first</span></td></tr>
-            <tr><td><strong>9</strong></td><td>**L17** ● Intro to Joins · ● Natural Join · ● Conditional Join · ● Outer Join · ● &quot;More/Less than Some&quot; type queries (division; ∀ / ≥ ALL forms) · **L18** `[Completion]` Relational calculus (tuple/domain) and RA↔calculus translation<br><span class="text-muted">Joins &amp; quantified queries (CLO7) · S/N L17–L18; A4 issued · Student expresses &quot;students who took *all* required courses&quot; by division and by ALL-quantification, same result both ways</span></td></tr>
-            <tr><td><strong>10</strong></td><td>**L19** `[Completion]` SQL I: DDL, keys/foreign keys/referential actions, DML · **L20** `[Completion]` SQL II: joins, grouping/aggregation, subqueries, quantified queries; executing L17 queries in SQL. *Lab 1: hands-on SQL*<br><span class="text-muted">SQL — schema + query writing from specification (CLO8) · S/N L19–L20; Lab 1 sheet (`Labs/DBMS/`); **A4 due**; project Milestone 2 due · Student writes schema + 5 queries reproducing the L17 results on the lab database, outputs verified</span></td></tr>
-            <tr><td><strong>11</strong></td><td>**L21** `[Completion]` Transactions, ACID, schedules, conflict serialisability (precedence graph) · **L22** `[Completion]` Locking, 2PL, deadlock, recovery (log, undo/redo). *Minor 2 (Wks 8–10) this week*<br><span class="text-muted">Transactions &amp; concurrency (CLO9) · S/N L21–L22; sprint: serialisability set · Student builds the precedence graph of a 2-transaction schedule and names the recovery action for a marked log line</span></td></tr>
-            <tr><td><strong>12</strong></td><td>**L23** `[Completion]` File organisation, indexing, B/B+ trees, access-cost estimation · **L24** Full-course BoS-pattern revision: mixed mock set (keys → normalisation → RA/SQL → transactions → indexing), decomposition clinic, project vivas<br><span class="text-muted">Mock paper under time, BoS pattern (CLO10, CLO11) · S/N L23–L24; **project final + viva due** · Student completes the mock set in the allotted time with ≥ 70% — the course&#39;s readiness criterion for the end-semester paper</span></td></tr>
-            <tr><td><strong>1–5</strong></td><td>Detailed Syllabus of DATABASE · DBMS for GATE · Introductory · DBMS Syllabus · Intro to DBMS<br><span class="text-muted">L01</span></td></tr>
-            <tr><td><strong>6–10</strong></td><td>File System vs DBMS · DBMS architectures · OLAP vs OLTP · Three-schema Architecture · Data Independence<br><span class="text-muted">L02</span></td></tr>
-            <tr><td><strong>11–15</strong></td><td>Concept of Keys (×2 in import) · Candidate &amp; Super Keys · Primary &amp; Alternate Keys · Model Qs: Number of Super Keys<br><span class="text-muted">L03</span></td></tr>
-            <tr><td><strong>16–17</strong></td><td>Foreign Keys · Referential (Key) Integrity Constraints<br><span class="text-muted">L04</span></td></tr>
-            <tr><td><strong>18–19</strong></td><td>Functional Dependency · Attribute Closure<br><span class="text-muted">L05</span></td></tr>
-            <tr><td><strong>20–21</strong></td><td>How to find number of Candidate Keys · Model Qs: Number of Candidate Keys<br><span class="text-muted">L06</span></td></tr>
-            <tr><td><strong>22–25</strong></td><td>Intro to ER Model · Types of Attributes · Relationships in ER diagram<br><span class="text-muted">L07</span></td></tr>
-            <tr><td><strong>26–29</strong></td><td>Cardinality &amp; Participation · One-to-Many · One-to-One · Many-to-Many Mapping<br><span class="text-muted">L08</span></td></tr>
-            <tr><td><strong>30–31</strong></td><td>Model Qs: min. number of tables – I · Self-Referential<br><span class="text-muted">L09</span></td></tr>
-            <tr><td><strong>32–33</strong></td><td>Weak Entity · Model Qs: min. number of tables – II<br><span class="text-muted">L10</span></td></tr>
-            <tr><td><strong>34–37</strong></td><td>Normalization (heading) · Armstrong Axioms · Equivalence of FDs · Canonical Cover<br><span class="text-muted">L11</span></td></tr>
-            <tr><td><strong>38–39</strong></td><td>Lossless Join Decomposition · Dependency Preserving Decomposition<br><span class="text-muted">L12</span></td></tr>
-            <tr><td><strong>40–43</strong></td><td>Normalization · 1NF · 2NF · 3NF<br><span class="text-muted">L13</span></td></tr>
-            <tr><td><strong>44–47</strong></td><td>BCNF · How to find Normal Form · Model Q: Highest Normal Form · Decomposition into Highest Normal Form<br><span class="text-muted">L14</span></td></tr>
-            <tr><td><strong>48–55</strong></td><td>Intro to RA · Selection &amp; Projection · Cartesian Product · Union · Set-Difference · Rename · Intersection<br><span class="text-muted">L15–L16</span></td></tr>
-            <tr><td><strong>56–60</strong></td><td>Intro to Joins · Natural Join · Conditional Join · Outer Join · &quot;More/Less than Some&quot; queries<br><span class="text-muted">L17</span></td></tr>
-            <tr><td><strong>Unit (weeks)</strong></td><td>Primary text — `&lt;Author&gt; Ch. &lt;n&gt;, p. &lt;p&gt;` (from `index.md`)<br><span class="text-muted">Secondary text — `&lt;Author&gt; Ch. &lt;n&gt;, p. &lt;p&gt;` (from `index.md`) · Status</span></td></tr>
+            <tr><td><strong>Unit 01</strong> &middot; Foundations &amp; Architecture</td><td>Lecture 01–03 · 3 lectures</td><td>2 / 3 published</td></tr>
+            <tr><td><strong>Unit 02</strong> &middot; Keys, Functional Dependencies &amp; ER Modelling</td><td>Lecture 04–11 · 8 lectures</td><td>0 / 8 published</td></tr>
+            <tr><td><strong>Unit 03</strong> &middot; Normalization &amp; Decomposition</td><td>Lecture 12–17 · 6 lectures</td><td>0 / 6 published</td></tr>
+            <tr><td><strong>Unit 04</strong> &middot; Relational Algebra, Calculus &amp; SQL</td><td>Lecture 18–24 · 7 lectures</td><td>0 / 7 published</td></tr>
+            <tr><td><strong>Unit 05</strong> &middot; Transactions, Recovery &amp; Indexing</td><td>Lecture 25–28 · 4 lectures</td><td>0 / 4 published</td></tr>
           </tbody>
         </table>
       </div>
+      <p style="margin-top:1.2rem"><a href="syllabus.md" class="btn-sm ghost">Download syllabus &darr;</a></p>
     </section>
 
     <section id="lectures" class="section">
       <div class="section-head">
-        <p class="section-eyebrow">&sect; 02 &middot; 3 lectures</p>
+        <p class="section-eyebrow">&sect; 02 &middot; Unit 01 · 3 lectures</p>
         <h2 class="section-title">Foundations &amp; Architecture</h2>
       </div>
       <div class="rail">
@@ -158,7 +135,7 @@
 
     <section class="section">
       <div class="section-head">
-        <p class="section-eyebrow">&sect; 03 &middot; 8 lectures</p>
+        <p class="section-eyebrow">&sect; 03 &middot; Unit 02 · 8 lectures</p>
         <h2 class="section-title">Keys, Functional Dependencies &amp; ER Modelling</h2>
       </div>
       <div class="rail">
@@ -255,7 +232,7 @@
 
     <section class="section">
       <div class="section-head">
-        <p class="section-eyebrow">&sect; 04 &middot; 6 lectures</p>
+        <p class="section-eyebrow">&sect; 04 &middot; Unit 03 · 6 lectures</p>
         <h2 class="section-title">Normalization &amp; Decomposition</h2>
       </div>
       <div class="rail">
@@ -330,7 +307,7 @@
 
     <section class="section">
       <div class="section-head">
-        <p class="section-eyebrow">&sect; 05 &middot; 7 lectures</p>
+        <p class="section-eyebrow">&sect; 05 &middot; Unit 04 · 7 lectures</p>
         <h2 class="section-title">Relational Algebra, Calculus &amp; SQL</h2>
       </div>
       <div class="rail">
@@ -416,7 +393,7 @@
 
     <section class="section">
       <div class="section-head">
-        <p class="section-eyebrow">&sect; 06 &middot; 4 lectures</p>
+        <p class="section-eyebrow">&sect; 06 &middot; Unit 05 · 4 lectures</p>
         <h2 class="section-title">Transactions, Recovery &amp; Indexing</h2>
       </div>
       <div class="rail">
@@ -472,21 +449,21 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <p class="footer-wordmark">DBMS · DBMS</p>
-          <p class="footer-tagline">Course materials published from the courseware folder via GitHub Pages.</p>
+          <p class="footer-tagline">Open course materials from Dr. Auqib Hamid Lone, GCET Kashmir. Published via GitHub Pages from the docs/ folder.</p>
         </div>
         <div>
           <p class="footer-heading">This course</p>
           <ul class="footer-nav">
-            <li><a href="#lectures">Lectures</a></li>
-            <li><a href="#syllabus">Weekly schedule</a></li>
+            <li><a href="#syllabus">Course syllabus</a></li>
+            <li><a href="#lectures">Weekly lectures</a></li>
             <li><a href="syllabus.md">Syllabus file</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-heading">Courseware</p>
           <ul class="footer-nav">
-            <li><a href="../../index.html">All courses</a></li>
-            <li><a href="../../index.html#courses">Course hubs</a></li>
+            <li><a href="../../index.html">Instructor home</a></li>
+            <li><a href="../../index.html#courses">All courses</a></li>
           </ul>
         </div>
       </div>

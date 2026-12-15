@@ -360,7 +360,7 @@ code {
     linear-gradient(180deg, rgba(6, 12, 32, 0.32) 0%, rgba(6, 12, 32, 0.70) 100%),
     radial-gradient(circle at 18% 22%, rgba(150, 175, 255, 0.14), transparent 46%),
     radial-gradient(circle at 84% 78%, rgba(232, 163, 91, 0.12), transparent 50%),
-    url("../public/COA.png");
+    linear-gradient(155deg, #24438f 0%, #16295c 48%, #0c1740 100%);
   background-size: cover;
   background-position: center;
 }
@@ -374,7 +374,7 @@ code {
     linear-gradient(180deg, rgba(6, 12, 32, 0.32) 0%, rgba(6, 12, 32, 0.70) 100%),
     radial-gradient(circle at 18% 22%, rgba(150, 175, 255, 0.14), transparent 46%),
     radial-gradient(circle at 84% 78%, rgba(232, 163, 91, 0.12), transparent 50%),
-    url("../public/MyBackground.png");
+    linear-gradient(155deg, #24438f 0%, #16295c 48%, #0c1740 100%);
   background-size: cover;
   background-position: center;
 }
