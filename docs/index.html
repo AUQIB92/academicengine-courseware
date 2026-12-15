@@ -2,42 +2,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Course Hubs — Academic Engine</title>
-  <meta name="description" content="Course hubs with lecture slides, notes, assignments and practice materials.">
-  <link rel="stylesheet" href="assets/hub.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courseware — Course hubs</title>
+  <meta name="description" content="Course hubs with lecture slides, notes, assignments, labs and practice sets.">
+  <meta name="theme-color" content="#24438f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324438f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23d98a3a' text-anchor='middle'%3EAL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,400;0,700;1,400&family=Inria+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/courseware.css">
 </head>
 <body>
-  <header class="topbar"><div class="container topbar-inner">
-    <a class="brand" href="./"><span class="mark">AE</span> Academic Engine</a>
-    <nav><a href="#courses">Courses</a></nav>
-  </div></header>
-  <main class="container">
-  <section class="hero">
-    <p class="eyebrow">Course hubs</p>
-    <h1>Teaching materials,<br>openly published.</h1>
-    <p class="sub">Slides, notes, assignments, labs and practice sets for every course — published from the local studio.</p>
-  </section>
-  <section class="block">
-    <h2>Courses</h2>
-    <div class="cards"><a class="course-card" href="courses/dbms/">
-      <span class="code-pill">DBMS</span>
-      <h3>DBMS</h3>
-      <p>Syllabus, lectures & published materials</p>
-      <div class="open">Open course hub →</div>
-    </a>
-<a class="course-card" href="courses/dbms-lecture-schedule/">
-      <span class="code-pill">DBMS-LECTURE-SCHEDULE</span>
-      <h3>DBMS</h3>
-      <p>Syllabus, lectures & published materials</p>
-      <div class="open">Open course hub →</div>
-    </a></div>
-  </section>
-</main>
-  <footer><div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;width:100%">
-    <span>Generated locally by Dr. Lone&rsquo;s Academic Engine · student-safe materials only</span>
-    <span>Updated 2026-12-15</span>
-  </div></footer>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="navbar" id="topnav">
+    <div class="container navbar-inner">
+      <a class="brand" href="./"><span class="mark">AL</span>Courseware</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#courses">Courses</a>
+        
+      </div>
+    </div>
+    <div class="nav-progress" id="navProgress"></div>
+  </nav>
+  <header class="hero hero-compact">
+    <div class="hero-frame" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Courseware &middot; Open course hubs</p>
+      <h1>Courseware</h1>
+      <p class="hero-tagline">Lecture slides, prose notes, assignments, labs and practice sets for every course — built from the course data folder and published via GitHub Pages.</p>
+      <div class="hero-chips">
+        <span class="chip-glass">2 courses</span>
+        <span class="chip-glass">Student-safe PDFs</span>
+        <span class="chip-glass">Published via GitHub Pages</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#courses" class="btn btn-glass">Browse courses</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" style="padding-top: 2.2rem">
+    <div class="alert">
+      <p><strong>Open courseware.</strong> Every material here is student-facing: slides, notes, assignments, labs and practice sets. Answer keys and private instructor files are never published.</p>
+    </div>
+
+    <section id="courses" class="section">
+      <div class="section-head">
+        <p class="section-eyebrow">&sect; 01 &middot; Teaching</p>
+        <h2 class="section-title">Course hubs</h2>
+      </div>
+      <div class="cards">
+        <a class="tile" href="courses/dbms/" data-glyph="&sect;">
+          <span class="kicker">DBMS</span>
+          <h3>DBMS</h3>
+          <p>Lecture schedule, slides, notes, assignments, labs and practice sets.</p>
+          <span class="meta">
+            <span class="badge">Syllabus included</span>
+            <span class="badge">Open materials</span>
+          </span>
+          <span class="go">Open course hub</span>
+        </a>
+        <a class="tile" href="courses/dbms-lecture-schedule/" data-glyph="&sect;">
+          <span class="kicker">DBMS-LECTURE-SCHEDULE</span>
+          <h3>DBMS</h3>
+          <p>Lecture schedule, slides, notes, assignments, labs and practice sets.</p>
+          <span class="meta">
+            <span class="badge">Syllabus included</span>
+            <span class="badge">Open materials</span>
+          </span>
+          <span class="go">Open course hub</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-wordmark">Courseware</p>
+          <p class="footer-tagline">Course hubs built from the course data folder and published via GitHub Pages.</p>
+        </div>
+        <div>
+          <p class="footer-heading">Courses</p>
+          <ul class="footer-nav">
+            <li><a href="courses/dbms/">DBMS</a></li>
+            <li><a href="courses/dbms-lecture-schedule/">DBMS-LECTURE-SCHEDULE</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Courseware</p>
+          <ul class="footer-nav">
+            <li><a href="#courses">All courses</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Courseware</p>
+        <p>Built with Dr. Lone&#39;s Academic Engine · Updated 2026-12-15</p>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#" aria-label="Back to top">&uarr;</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    if (toggle && links) {
+      toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('active');
+        toggle.classList.toggle('active', open);
+        toggle.setAttribute('aria-expanded', open);
+        document.body.classList.toggle('menu-open', open);
+      });
+      links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        links.classList.remove('active'); toggle.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false'); document.body.classList.remove('menu-open');
+      }));
+    }
+    const nav = document.getElementById('topnav');
+    const progress = document.getElementById('navProgress');
+    const totop = document.querySelector('.to-top');
+    addEventListener('scroll', () => {
+      if (nav) nav.classList.toggle('scrolled', scrollY > 8);
+      if (totop) totop.classList.toggle('visible', scrollY > 520);
+      if (progress) {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(scrollY / max, 1) : 0) + ')';
+      }
+    }, { passive: true });
+    if (totop) totop.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
+    const fill = document.querySelector('.ribbon .fill');
+    if (fill) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { fill.style.width = fill.dataset.fill + '%'; io.unobserve(e.target); } });
+      }, { threshold: 0.4 });
+      io.observe(fill.closest('.ribbon'));
+    }
+  </script>
 </body>
 </html>
